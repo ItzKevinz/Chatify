@@ -18,7 +18,7 @@ export default function Login({ onLogin }) {
       const user = result.user;
 
       // SIMPAN USER KE DATABASE
-      const res = await axios.post("http://https://chatify-backend-production-fdfa.up.railway.app/users", {
+      const res = await axios.post("https://chatify-backend-production-fdfa.up.railway.app/users", {
         google_id: user.uid,
         name: user.displayName,
         email: user.email,
